@@ -18,9 +18,9 @@ the font itself:
    exposes `unicodedata` helpers; `fontTools.unicodedata.script()` maps a
    codepoint to a script tag. Count coverage per script, keep the ones the font
    substantially supports.
-2. **Style read.** Use the OS/2 and `head` tables (weight class, width class,
+1. **Style read.** Use the OS/2 and `head` tables (weight class, width class,
    italic bit) to describe the style beyond the `name` string.
-3. **Compose.** With scripts and style in hand, write a single generated
+1. **Compose.** With scripts and style in hand, write a single generated
    sentence — "A bold sans-serif covering Latin, Greek, and Cyrillic." — used
    when no stub matches.
 

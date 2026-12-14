@@ -22,7 +22,7 @@ pip install git+https://github.com/twardoch/font-copywriter
 font-copywriter <font_or_folder> <desc_path> [art_path] [stub_folder]
 ```
 
-| Argument         | Meaning                                                              |
+| Argument         | Meaning                                                             |
 | ---------------- | ------------------------------------------------------------------- |
 | `font_or_folder` | One font file (`.ttf`, `.otf`, `.ttc`, `.otc`) or a folder of them. |
 | `desc_path`      | Folder for the generated `<Family>.md` descriptions.                |
@@ -64,8 +64,8 @@ The package ships stubs for the Noto families under `src/font_copywriter/data/st
 ## How it works
 
 1. **Read** — fontTools opens each font; the `name` table gives family, styles, designer, and licence, the `cmap` gives the character set.
-2. **Match** — the family name is folded and matched against the stub filenames. A hit supplies the blurb; a miss skips it.
-3. **Write** — a description lands as `<Family>.md`; when an art folder is given, a specimen lands as `<Family>.txt` holding only drawable characters.
+1. **Match** — the family name is folded and matched against the stub filenames. A hit supplies the blurb; a miss skips it.
+1. **Write** — a description lands as `<Family>.md`; when an art folder is given, a specimen lands as `<Family>.txt` holding only drawable characters.
 
 ## Develop
 

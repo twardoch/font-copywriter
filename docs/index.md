@@ -50,8 +50,8 @@ written = copywrite("fonts/", "descriptions/", art_path="art/")
 ## How it works
 
 1. **Read** — fontTools opens each font; the `name` table gives family, styles, designer, and licence, the `cmap` gives the character set. Missing records come back as empty strings, never `None`.
-2. **Match** — the family name is folded to lowercase letters and digits (`Noto Sans` → `notosans`) and matched against the stub filenames (`NotoSans.md`). A hit supplies the blurb; a miss just skips it.
-3. **Write** — a Markdown description lands in the description folder as `<Family>.md`; when an art folder is given, a text specimen lands there as `<Family>.txt`, holding only the characters the font can actually draw.
+1. **Match** — the family name is folded to lowercase letters and digits (`Noto Sans` → `notosans`) and matched against the stub filenames (`NotoSans.md`). A hit supplies the blurb; a miss just skips it.
+1. **Write** — a Markdown description lands in the description folder as `<Family>.md`; when an art folder is given, a text specimen lands there as `<Family>.txt`, holding only the characters the font can actually draw.
 
 ## Stubs
 
